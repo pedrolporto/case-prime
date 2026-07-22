@@ -1,0 +1,31 @@
+openapi: 3.0.3
+info:
+  title: Score demonstrativo PRIME
+  version: 0.1.0
+  description: Contrato fictício, sem correspondência com a aplicação corporativa.
+paths:
+  /demonstracao/meu-score:
+    get:
+      summary: Exibe um score sintético do usuário autenticado
+      responses:
+        '200':
+          description: Score demonstrativo
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  total:
+                    type: integer
+                  nivel:
+                    type: string
+                  componentes:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        nome:
+                          type: string
+                        pontos:
+                          type: integer
+

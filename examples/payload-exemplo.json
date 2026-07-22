@@ -1,0 +1,20 @@
+{
+  "aviso": "Exemplo fictício sem correspondência com regras institucionais",
+  "participante": {
+    "nomeExibicao": "Profissional Demonstrativo",
+    "categoria": "DEMO"
+  },
+  "ciclo": {
+    "nome": "Ciclo Demonstração 2026",
+    "status": "ATIVO"
+  },
+  "score": {
+    "total": 780,
+    "nivel": "NÍVEL EXEMPLO",
+    "componentes": [
+      { "nome": "Indicador A", "pontos": 420 },
+      { "nome": "Indicador B", "pontos": 360 }
+    ]
+  }
+}
+
